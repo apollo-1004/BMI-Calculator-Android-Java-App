@@ -4,3 +4,4 @@
 2023-09-27 11:49:18 +0000 - Added logging for debugging purposes
 2023-09-27 10:45:35 +0000 - Implemented backup and restore functionality
 2023-09-27 17:57:08 +0000 - Refactored database queries
+2023-09-27 11:27:26 +0000 - Updated documentation with examples
