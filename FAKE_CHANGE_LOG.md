@@ -6,3 +6,4 @@
 2023-09-27 17:57:08 +0000 - Refactored database queries
 2023-09-27 11:27:26 +0000 - Updated documentation with examples
 2023-10-01 16:09:46 +0000 - Updated dependencies to latest versions
+2023-10-01 10:12:23 +0000 - Added support for dark mode
