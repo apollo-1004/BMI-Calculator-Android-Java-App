@@ -8,3 +8,4 @@
 2023-10-01 16:09:46 +0000 - Updated dependencies to latest versions
 2023-10-01 10:12:23 +0000 - Added support for dark mode
 2023-10-05 11:19:18 +0000 - Updated dependencies to latest versions
+2023-10-06 12:58:10 +0000 - Added support for OAuth authentication
