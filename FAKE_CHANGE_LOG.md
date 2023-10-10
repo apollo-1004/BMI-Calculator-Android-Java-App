@@ -12,3 +12,4 @@
 2023-10-09 14:18:17 +0000 - Fixed issue with data validation
 2023-10-09 16:37:52 +0000 - Added support for user avatars
 2023-10-09 15:17:59 +0000 - Added unit tests for authentication module
+2023-10-10 13:44:50 +0000 - Resolved compatibility issues with Python 3.9
