@@ -44,3 +44,4 @@
 2023-10-29 09:56:38 +0000 - Refactored code for better readability
 2023-10-30 13:49:19 +0000 - Removed deprecated code
 2023-10-30 11:36:54 +0000 - Added support for file uploads
+2023-10-30 18:52:02 +0000 - Fixed broken links in documentation
